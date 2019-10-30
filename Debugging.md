@@ -1,6 +1,6 @@
 The marklogic-geo-data-services is a very complex combination of TDE, Optic Pipelines, Search, GeoJSON transformation, performance modeling, and REST all through configuration. This complex set of capabilities can be hard to follow, so we tried to add robust debugging that can be turned toggled when debugging configuration.
 
-To see the logging, enable the `KOOP-DEBUG` diagnostic [event for the group](https://docs.marklogic.com/guide/admin/auditing#id_68339).
+To see the logging, enable the `KOOP-DEBUG` diagnostic [event for the group](https://docs.marklogic.com/guide/admin/auditing#id_68339) and check your application's [ErrorLog](https://docs.marklogic.com/guide/admin/logfiles#id_22670).
 
 **Example Output**
 ```
