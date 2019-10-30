@@ -8,5 +8,5 @@ Sample TDEs:
 * Multiple Points per Document
 
 Tips:
-* Object IDs when working with Esri tools
+* [Object IDs when working with Esri tools](https://github.com/marklogic-community/marklogic-geo-data-services/wiki/Object-IDs-for-working-with-Esri-Tools)
 * Using TDE variables
