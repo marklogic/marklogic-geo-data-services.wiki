@@ -10,4 +10,4 @@ Sample TDEs:
 
 Tips:
 * [Object IDs when working with Esri tools](https://github.com/marklogic-community/marklogic-geo-data-services/wiki/Object-IDs-for-working-with-Esri-Tools)
-* Using TDE variables
+* [Using TDE variables](https://github.com/marklogic-community/marklogic-geo-data-services/wiki/TDE-Variables)
