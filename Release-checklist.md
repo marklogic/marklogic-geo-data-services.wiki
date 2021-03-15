@@ -10,7 +10,7 @@
 
 1. Review and merge all PR(s) for release into `develop` branch.  Make any necessary changes or updates.
 2. Update `version` in `gradle.properties`.
-3. Update `exports.version` in `src/main/ml-modules/version.sjs`.
+3. Update `exports.version` in `src/main/ml-modules/ext/version.sjs`.
 4. Run all tests.  See the [Testing](https://github.com/marklogic-community/marklogic-geo-data-services#testing) section in the README for details.
 5. Update the package versions declared in the example project's `build.gradle`: both under `buildscript/dependencies/classpath` and `dependencies/mlBundle`
 6. Make any updates to `README.md`; at minimum, update the version numbers within the text.
